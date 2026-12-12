@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Readiness report: PM1200 quad-output power management IC data sheet</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; color: #1f2328; line-height: 1.5; }
+  h2 { margin-bottom: .5rem; }
+  h3 { margin-top: 2rem; border-bottom: 1px solid #d0d7de; padding-bottom: .25rem; }
+  .badge { display: inline-block; padding: .2rem .7rem; border-radius: 999px; font-weight: 600; color: #fff; }
+  .amber { background: #b7791f; }
+  .meta p { margin: .35rem 0; }
+  ul.checklist { list-style: none; padding-left: 0; }
+  ul.checklist li { margin: .45rem 0; display: flex; gap: .5rem; align-items: flex-start; }
+  ul.checklist input { margin-top: .3rem; }
+  .tag { font-size: .8rem; font-weight: 600; padding: .05rem .45rem; border-radius: 4px; white-space: nowrap; }
+  .warning { background: #fff4d6; color: #7a5200; }
+  .review { background: #e7eefc; color: #1e40af; }
+  code { background: #f3f4f6; padding: 0 .25rem; border-radius: 3px; }
+</style>
+</head>
+<body>
+
+<h2>Readiness report: PM1200 quad-output power management IC data sheet</h2>
+
+<div class="meta">
+  <p><strong>Verdict:</strong> <span class="badge amber">Ready with fixes</span></p>
+  <p><strong>Combined score:</strong> 92/100 &nbsp;(style 92, completeness 92)</p>
+</div>
+
+<h3>Reviewer checklist</h3>
+<ul class="checklist">
+  <li><input type="checkbox"><span><span class="tag warning">warning</span> completeness-check C-DS-10 line 77: Add every external pin to Table 8, including the reset pin that tRST refers to, each with its pin number and function.</span></li>
+  <li><input type="checkbox"><span><span class="tag warning">warning</span> completeness-check C-DS-5 line 57: Add the commercial-grade operating temperature range to the recommended operating conditions.</span></li>
+  <li><input type="checkbox"><span><span class="tag warning">warning</span> style-review T2 line 8: Change "Rev. 1" to "Revision 1" to match line 3.</span></li>
+  <li><input type="checkbox"><span><span class="tag warning">warning</span> style-review T2 line 114: Change "v.1" to the same revision label used on line 3.</span></li>
+  <li><input type="checkbox"><span><span class="tag warning">warning</span> style-review T2 line 14: Use one term for the converters, "step-down" or "buck", throughout the document.</span></li>
+  <li><input type="checkbox"><span><span class="tag warning">warning</span> style-review T3 line 8: Spell out "IC" at its first use in the body, which comes before the expansion on line 14.</span></li>
+  <li><input type="checkbox"><span><span class="tag review">needs review</span> completeness-check C-ALL-3: Does naming the Evaluation Board guide without a hyperlink meet the related-topics requirement?</span></li>
+  <li><input type="checkbox"><span><span class="tag review">needs review</span> completeness-check C-DS-12: Should Figure 1 (line 106, caption only) be added, or marked "not included in this copy"?</span></li>
+  <li><input type="checkbox"><span><span class="tag review">needs review</span> style-review T3 line 1: Should the title spell out "IC"?</span></li>
+  <li><input type="checkbox"><span><span class="tag review">needs review</span> style-review F1 line 8: Is the title-case line a heading that needs sentence case, or a duplicated header to remove?</span></li>
+</ul>
+
+<h3>Passed</h3>
+<p>Style: T1, T4, V1, V2, V3, V4, F2, F3, F4, F5, F6, C1, C2<br>
+Completeness: C-ALL-1, C-ALL-2, C-DS-1, C-DS-2, C-DS-3, C-DS-4, C-DS-6, C-DS-7, C-DS-8, C-DS-9, C-DS-11, C-DS-13, C-DS-14</p>
+
+<h3>Suggestions (not blocking)</h3>
+<p>None.</p>
+
+</body>
+</html>

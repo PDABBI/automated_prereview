@@ -1,0 +1,7 @@
+{
+  "sample": "samples/03-vx500-datasheet-rev3.md",
+  "note": "Completeness only. Hand-derived from the datasheet requirements (C-DS-1 to C-DS-14) in the hand run; style fields not set.",
+  "doc_type": "datasheet",
+  "completeness_score": 57,
+  "completeness_counts": {"error": 3, "warning": 3, "suggestion": 1, "needs review": 1}
+}

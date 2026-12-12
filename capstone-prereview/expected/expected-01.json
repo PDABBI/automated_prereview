@@ -1,0 +1,9 @@
+{
+  "sample": "samples/sample-draft-01.md",
+  "note": "Hand-derived from the skill rules before running the prototype.",
+  "verdict": "Not ready",
+  "style_score": 82,
+  "completeness_score": 76,
+  "style_counts": {"error": 1, "warning": 6, "suggestion": 2, "needs review": 0},
+  "completeness_counts": {"error": 1, "warning": 3, "suggestion": 2, "needs review": 0}
+}

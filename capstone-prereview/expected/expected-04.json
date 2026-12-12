@@ -1,0 +1,7 @@
+{
+  "sample": "samples/04-pm1200-datasheet.md",
+  "note": "Completeness only, like expected-03. A different product: a complete, well-formed PMIC datasheet. All required sections present; only the figure placeholder needs a human to confirm.",
+  "doc_type": "datasheet",
+  "completeness_score": 100,
+  "completeness_counts": {"error": 0, "warning": 0, "suggestion": 0, "needs review": 1}
+}
