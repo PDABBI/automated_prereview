@@ -15,8 +15,8 @@ Every compared field matches on all four samples. They cover both document types
 
 ## What worked
 
-- Verdicts matched on both samples.
-- Completeness scores matched on both samples.
+- Verdicts matched on all four samples.
+- Completeness scores matched on all four samples.
 - Sample 02: the style score, both warnings, and the needs-review item on the title's acronym all matched.
 - The "PDF in a heading" rule fired on the right line.
 - Sample 01: the sentence-case error, passive voice, the unspelled acronym (API), and the missing fence language were all caught.
